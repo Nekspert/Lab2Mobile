@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_zero">0dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+
+    <dimen name="artwork_image_width">300dp</dimen>
+    <dimen name="artwork_image_height">400dp</dimen>
+
+    <dimen name="artwork_title_text_size">24sp</dimen>
+    <dimen name="artwork_author_text_size">16sp</dimen>
+    <dimen name="artwork_year_text_size">14sp</dimen>
+
+    <dimen name="controller_button_height">48dp</dimen>
+    <dimen name="controller_button_spacing">16dp</dimen>
+</resources>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Art Space - Новые семь чудес</string>
+    <string name="gallery_title">Новые семь чудес света</string>
+
+    <string name="btn_previous">Назад</string>
+    <string name="btn_next">Вперёд</string>
+    <string name="btn_previous_hint">Перейти к предыдущему экспонату</string>
+    <string name="btn_next_hint">Перейти к следующему экспонату</string>
+
+    <string name="artwork_1_title">Колизей</string>
+    <string name="artwork_1_artist">Инициирован императором Веспасианом; завершён при Тите</string>
+    <string name="artwork_1_year">70–80 гг. н.э.</string>
+    <string name="artwork_1_info">Рим, Италия — 80 г. н.э.</string>
+    <string name="artwork_1_description">Колизей — знаменитый римский амфитеатр для зрелищ, гладиаторских боёв и публичных мероприятий; символ античного инженерного искусства.</string>
+    <string name="artwork_1_cd">Фотография Колизея в Риме</string>
+
+    <string name="artwork_2_title">Великая китайская стена</string>
+    <string name="artwork_2_artist">Строилась разными династиями (включая Цинь и Мин)</string>
+    <string name="artwork_2_year">Строительство велось веками (VII в. до н.э. — XVII в.)</string>
+    <string name="artwork_2_info">Китай (участки рядом с Пекином) — строилась веками</string>
+    <string name="artwork_2_description">Обширная система укреплений для защиты границ и контроля торговых путей; строительство велось многими правителями и династиями.</string>
+    <string name="artwork_2_cd">Вид на Великую китайскую стену</string>
+
+    <string name="artwork_3_title">Мачу-Пикчу</string>
+    <string name="artwork_3_artist">Приписывают инкскому правителю Пачакутеку</string>
+    <string name="artwork_3_year">XV век (ок. 1450–1460)</string>
+    <string name="artwork_3_info">Регион Куско, Перу — XV век</string>
+    <string name="artwork_3_description">Горный город-инкат, известный сухой кладкой, террасами и живописным расположением — выдающийся пример архитектуры инков.</string>
+    <string name="artwork_3_cd">Панорамный вид на Мачу-Пикчу</string>
+
+    <string name="artwork_4_title">Петра</string>
+    <string name="artwork_4_artist">Построена и обитаема набатеями</string>
+    <string name="artwork_4_year">Расцвет ок. I в. до н.э. — I в. н.э.</string>
+    <string name="artwork_4_info">Муста/Маан губернаторство, Иордания — I в. до н.э. – I в. н.э.</string>
+    <string name="artwork_4_description">Петра знаменита фасадами, высеченными в скале, и системой водоснабжения; важный торговый центр древнего набатейского царства.</string>
+    <string name="artwork_4_cd">Фасад Петры, высеченный в скале</string>
+
+    <string name="artwork_5_title">Тадж-Махал</string>
+    <string name="artwork_5_artist">Приписывается архитектору Устад Ахмад Лахавари</string>
+    <string name="artwork_5_year">Завершён в 1653 г.</string>
+    <string name="artwork_5_info">Агра, Уттар-Прадеш, Индия — 1653</string>
+    <string name="artwork_5_description">Мавзолей из белого мрамора, построенный императором Шах-Джаханом в память о Мумтаз-Махал; знаменит симметрией, отделкой и садами.</string>
+    <string name="artwork_5_cd">Вид на Тадж-Махал спереди</string>
+
+    <string name="artwork_6_title">Статуя Христа-Искупителя</string>
+    <string name="artwork_6_artist">Проектировал Эйтор да Силва Кошта; скульптор — Поль Ландовски</string>
+    <string name="artwork_6_year">Завершена в 1931 г.</string>
+    <string name="artwork_6_info">Рио-де-Жанейро, Бразилия — 1931</string>
+    <string name="artwork_6_description">Колоссальная статуя Иисуса в стиле ар-деко, ставшая символом Бразилии; расположена на горе Корковаду с видом на город.</string>
+    <string name="artwork_6_cd">Статуя Христа-Искупителя с видом на Рио</string>
+
+    <string name="artwork_7_title">Чичен-Ица</string>
+    <string name="artwork_7_artist">Построена цивилизацией майя</string>
+    <string name="artwork_7_year">Ок. 600–900 гг. н.э.</string>
+    <string name="artwork_7_info">Юкатан, Мексика — построена ок. 600–900 гг. н.э.</string>
+    <string name="artwork_7_description">Крупный довоенный город майя с пирамидой Кукулькана, площадями и памятниками, связанными с астрономией и культовыми практиками.</string>
+    <string name="artwork_7_cd">Пирамида Кукулькана в Чичен-Ице</string>
+</resources>

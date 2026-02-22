@@ -1,3 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Lab2Mobile</string>
+    <string name="app_name">Art Space - New Seven Wonders</string>
+    <string name="gallery_title">New Seven Wonders of the World</string>
+
+    <string name="btn_previous">Previous</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_previous_hint">Navigate to previous exhibit</string>
+    <string name="btn_next_hint">Navigate to next exhibit</string>
+
+    <string name="artwork_1_title">Colosseum</string>
+    <string name="artwork_1_artist">Initiated by Emperor Vespasian; completed under Titus</string>
+    <string name="artwork_1_year">AD 70–80</string>
+    <string name="artwork_1_info">Rome, Italy — AD 80</string>
+    <string name="artwork_1_description">The Colosseum is an iconic Roman amphitheatre used for public spectacles, gladiatorial contests and other events. It remains a symbol of imperial Rome and ancient engineering.</string>
+    <string name="artwork_1_cd">Photo of the Colosseum in Rome</string>
+
+    <string name="artwork_2_title">Great Wall of China</string>
+    <string name="artwork_2_artist">Built by various dynasties (notably Qin and Ming)</string>
+    <string name="artwork_2_year">Built over centuries (7th century BC–17th century AD)</string>
+    <string name="artwork_2_info">China (sections near Beijing) — built over centuries</string>
+    <string name="artwork_2_description">A vast series of walls and fortifications, the Great Wall was constructed to protect against invasions and to control borders and trade routes.</string>
+    <string name="artwork_2_cd">View of the Great Wall of China</string>
+
+    <string name="artwork_3_title">Machu Picchu</string>
+    <string name="artwork_3_artist">Attributed to the Inca ruler Pachacuti</string>
+    <string name="artwork_3_year">15th century (c. 1450–1460)</string>
+    <string name="artwork_3_info">Cusco Region, Peru — 15th century</string>
+    <string name="artwork_3_description">An outstanding example of Inca architecture, Machu Picchu is a mountain citadel known for its dry-stone construction, terraces and panoramic setting.</string>
+    <string name="artwork_3_cd">Panoramic view of Machu Picchu</string>
+
+    <string name="artwork_4_title">Petra</string>
+    <string name="artwork_4_artist">Built and inhabited by the Nabataeans</string>
+    <string name="artwork_4_year">Flourished c. 1st century BC–1st century AD</string>
+    <string name="artwork_4_info">Ma\'an Governorate, Jordan — 1st century BC–1st century AD</string>
+    <string name="artwork_4_description">Petra is famed for its rock-cut architecture and water conduit system, and served as a major trading hub of the ancient Nabataean kingdom.</string>
+    <string name="artwork_4_cd">Facade of Petra carved in rock</string>
+
+    <string name="artwork_5_title">Taj Mahal</string>
+    <string name="artwork_5_artist">Designed by the Mughal architect Ustad Ahmad Lahauri (attributed)</string>
+    <string name="artwork_5_year">Completed 1653</string>
+    <string name="artwork_5_info">Agra, Uttar Pradesh, India — 1653</string>
+    <string name="artwork_5_description">A mausoleum of white marble built by Emperor Shah Jahan in memory of Mumtaz Mahal, celebrated for its symmetry, decorative arts and gardens.</string>
+    <string name="artwork_5_cd">Front view of the Taj Mahal</string>
+
+    <string name="artwork_6_title">Christ the Redeemer</string>
+    <string name="artwork_6_artist">Designed by Heitor da Silva Costa; statue by Paul Landowski</string>
+    <string name="artwork_6_year">Completed 1931</string>
+    <string name="artwork_6_info">Rio de Janeiro, Brazil — 1931</string>
+    <string name="artwork_6_description">A colossal Art Deco statue of Jesus Christ overlooking Rio; a cultural icon and symbol of Brazil, perched atop Mount Corcovado.</string>
+    <string name="artwork_6_cd">Statue of Christ the Redeemer overlooking Rio</string>
+
+    <string name="artwork_7_title">Chichen Itza</string>
+    <string name="artwork_7_artist">Built by the Maya civilization</string>
+    <string name="artwork_7_year">c. 600–900 AD</string>
+    <string name="artwork_7_info">Yucatan, Mexico — built c. 600–900 AD</string>
+    <string name="artwork_7_description">A major pre-Columbian city featuring the Kukulkan pyramid, complex plazas and astronomy-linked architecture of the Maya people.</string>
+    <string name="artwork_7_cd">The Kukulkan pyramid at Chichen Itza</string>
 </resources>
